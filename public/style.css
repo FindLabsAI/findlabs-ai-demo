@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+.chat {
+  height: 400px;
+  overflow-y: auto;
+  background: #222;
+  padding: 10px;
+}
+
+.msg {
+  margin: 8px 0;
+}
+
+.user {
+  text-align: right;
+}
+
+.bubble {
+  background: #333;
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+}
